@@ -1,0 +1,33 @@
+{
+  "schema": "run-proof/v1",
+  "id": "DLG-M02",
+  "claim": "value set of Dr(G) for r=1,2,3 over ALL 14 groups of order <= 8 (covering set, not the class)",
+  "source_anchor": [
+    "E:Open-Problem-1",
+    "C:§3.1",
+    "E:§9.1"
+  ],
+  "command_as_run": "python3 tools/defect_value_set.py",
+  "pinned_command": "python3 tools/defect_value_set.py",
+  "environment": "python3 3.13.14, stdlib only (itertools, fractions, sys); no network, no group library, no vendored table, no RNG",
+  "clean_tree": "copy of this repository without .git",
+  "runs": 2,
+  "exit_codes": [
+    0,
+    0
+  ],
+  "stdout_bytes": 1775,
+  "stdout_sha256": "ebab2021579dd248ff02551410dc4f12eb5225fa9959fe57a6bb3be252c5367a",
+  "stdout_identical_across_runs": true,
+  "script": "tools/defect_value_set.py",
+  "script_sha256": "c12581527616d95a844e45bbc3ead2e3ba1087532f1cd1f5be5f0fce2313c0a2",
+  "expected_output_line": "RESULT: VALUE SET (covering |G|<=8) EXACT",
+  "ran_at_utc": "2026-12-13T09:47:50Z",
+  "values": {
+    "r=1": "1..8",
+    "r=2": "1, 11/6, 2, 3, 7/2, 4, 5, 6, 7, 8",
+    "r=3": "1, 49/36, 2, 11/4, 3, 4, 5, 6, 7, 8"
+  },
+  "scope": "covering set: complete up to order 8 only. E:Open-Problem-1 asks for the class of all nonabelian groups, which this does not answer. E:§9.1 warns that a covering set is not an evidential basis for a value-set determination; that warning is inherited here.",
+  "note": "abelian Dr=|G| on every abelian group; the two nonabelian values at r=2 (11/6 for S3, 7/2 for D4 and Q8) sit strictly inside the abelian spectrum, so at this order a value alone does not reveal abelian-ness."
+}
