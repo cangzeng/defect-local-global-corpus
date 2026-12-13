@@ -1,0 +1,9 @@
+A  ATT-01.md   4   Item one, Item two, Item three, Item four
+B  ATT-02.md  NO-PATTERN
+C  ATT-03.md   6   First, Second, First, Second, Third, Fourth
+D  ATT-04.md   4   One, Two, Three, Four
+E  ATT-05.md   3   First, Second, Third
+
+TOTAL enumerated items: 17  (NO-PATTERN: B)
+MERGE DISCLOSED: C:Open-Problem-1 = E:Open-Problem-2 is one question registered in two volumes; the register counts it once. This script counts text, not questions.
+RESULT: PARTIAL — the total is a lower bound; B print no ordinal list
