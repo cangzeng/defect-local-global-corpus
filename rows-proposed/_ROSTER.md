@@ -10,7 +10,7 @@
 | M05 | D:Open-Problem-4 | agent-math-ledger | SUSPENDED |
 | M06 | E:Open-Problem-1 | agent-math-ledger | SUSPENDED |
 | M07 | C:Open-Problem-2 | agent-math-ledger | SUSPENDED |
-| M08 | C:Open-Problem-1 == E:Open-Problem-2 | agent-math-ledger | SUSPENDED |
+| M08 | C:Open-Problem-1 = E:Open-Problem-2 | agent-math-ledger | SUSPENDED |
 | M09 | E:Open-Problem-3 | agent-math-ledger | SUSPENDED |
 | M10 | D:Open-Problem-2 | agent-math-ledger | SUSPENDED |
 | M11 | C:Open-Problem-3 | agent-math-ledger | SUSPENDED |
