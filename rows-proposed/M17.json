@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M17",
+  "proposal_id": "M17",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "A function-field form of the Ono-Sansuc identity.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-02.pdf",
+    "locator": "B:Open-Problem-2"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "A function-field form of the Ono-Sansuc identity.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "the number-field form is established at B's strata",
+    "restart_condition": "state the identity for tori over function fields, fix the measure normalization, give replacement conditions for finiteness of Sha, and one constant-field instance"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "B:Open-Problem-2",
+      "status": "open",
+      "missing_reason": "no function-field statement exists; measure normalization is the open work"
+    }
+  ],
+  "budget": {
+    "t": 28800,
+    "L": 48,
+    "k": 2,
+    "E": "python3 >=3.8; the statement precedes any checker"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}
