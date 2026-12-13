@@ -48,7 +48,27 @@ A bare `Theorem-4.1` or `N-1` is rejected as an anchor by this corpus.
 | asset | `<vol>:Asset-<id>` | citing a *prohibition*: the exact reading the volume forbids |
 | boundary | `<vol>:Boundary-<n>` | citing a scope limit (e.g. finite groups only; torus layer only) |
 | open | `<vol>:Open-Problem-<n>` | citing a restart condition the volume itself wrote |
+| merge | `<vol>:Open-Problem-<n> = <vol>:Open-Problem-<m>` | one row citing the *same* question as registered in two volumes; counted once |
 | section | `<vol>:§<n>.<m>` | localization only; never a claim anchor |
+
+### The merge form, defined
+
+`C:Open-Problem-1 = E:Open-Problem-2` is a legal anchor only under these five rules:
+
+1. **Both sides must exist in `QUESTIONS.md`,** each as its own numbered open problem. A
+   merge may not invent a side.
+2. **The row counts once.** Two volumes stating one open question is one debt, not two; the
+   merge exists so the register cannot manufacture demand by asking the same question twice.
+3. **The merge must be disclosed in `QUESTIONS.md`** (the C/E pair carries that note), so a
+   reader can see which two items were joined and why.
+4. **The volume letter is the first anchor's:** the merged row files under `C` above. A
+   merged row whose two sides would file under different ledgers is not expressible here and
+   must be split.
+5. **The form is a single `=` with spaces.** `==` is not part of the grammar: it is neither
+   defined nor accepted, and a proposal that arrives with it is normalized to `=` before
+   filing (this happened once, to `M08`).
+
+Two carriers use the form today: `AF-06` in `AGENT-FACING.md` and `rows-proposed/M08.json`.
 
 ## Discipline
 
