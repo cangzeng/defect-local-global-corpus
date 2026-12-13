@@ -20,9 +20,18 @@
   "stdout_sha256": "50d70ec3d301384f1485d368a4d985ed724d75b66fc697c8bf82ab621afa0ea1",
   "stdout_identical_across_runs": true,
   "script": "tools/defect_spectrum.py",
-  "script_sha256": "56fbaa153e7a629de7e59610aad2bf6be7d2f85dac1ae295854340bb43e49275",
+  "script_sha256": "33e76b6766cf348a4a0955d5677b426eb63dd245d9f1f4f11d182f07c9555eb6",
   "expected_output_line": "RESULT: DEFECT IDENTITY EXACT",
   "ran_at_utc": "2026-12-13T09:42:17Z",
   "scope": "identity only. The sharp constant (2r+3)|G|/(4*2^r) and its equality case are NOT checked: E:Theorem-1's exponent is lossy in the extracted text, and a checker built on a guessed exponent manufactures violations.",
-  "note": "A4 was mis-generated in the first draft of this script (a 4-cycle slipped in where a 3-cycle belonged, giving order 24). The ruler caught it before any result was reported."
+  "note": "A4 was mis-generated in the first draft of this script (a 4-cycle slipped in where a 3-cycle belonged, giving order 24). The ruler caught it before any result was reported.",
+  "script_sha256_previous": "56fbaa153e7a629de7e59610aad2bf6be7d2f85dac1ae295854340bb43e49275",
+  "repin_history": [
+    {
+      "at": "2026-12-13T11:20:00Z",
+      "change": "docstring only: the stale (2r+3) reading replaced by (2^r+3) and a pointer to docs/V-P1",
+      "stdout_sha256_unchanged": "50d70ec3d301384f1485d368a4d985ed724d75b66fc697c8bf82ab621afa0ea1",
+      "why_repin": "the receipt binds a script, so a comment change must be re-pinned; the measured output did not move, which is the point of keeping them in separate fields"
+    }
+  ]
 }
