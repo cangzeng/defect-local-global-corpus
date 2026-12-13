@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M06",
+  "proposal_id": "M06",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "The value set of Dr/|G| over nonabelian groups for fixed r, and its limit-point structure.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-05.pdf",
+    "locator": "E:Open-Problem-1"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "The value set of Dr/|G| over nonabelian groups for fixed r, and its limit-point structure.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "the constant sequence (2r+3)/(4*2^r) is the maximum point sequence; PSL(2,q) gives the lower approach",
+    "restart_condition": "complete the value-set determination for at least one fixed r, or classify the limit points"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "E:Open-Problem-1",
+      "status": "open",
+      "missing_reason": "needs a group library or an explicit class-boundary declaration; a covering set is not sufficient (E:§9.1) and is already shipped as DLG-M02"
+    }
+  ],
+  "budget": {
+    "t": 28800,
+    "L": 48,
+    "k": 2,
+    "E": "python3 >=3.8 plus a group census up to a stated order bound"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}
