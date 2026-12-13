@@ -12,10 +12,16 @@ network.
 
 Scope discipline (learned on the first draft of this file): this script checks the
 IDENTITY only, not the volume's sharp constant. The extracted text of E:Theorem-1 is lossy
-exactly at the exponent ("4 · 2r" survives as plain text), and a checker built on a guessed
-exponent manufactures violations. Anything about the sharp constant (2r+3)|G|/(4*2^r) and
-its equality case is therefore NOT checked here; it is carried as an open reading in the
-corpus instead.
+exactly at the exponent, and a checker built on a guessed exponent manufactures violations:
+the first draft guessed (2r+3) and printed a false "violation of the theorem" for D4 at r=3.
+
+That constant has since been resolved from a RENDERED page rather than from extracted text:
+it is (2^r+3)|G|/(4*2^r), with equality iff |G:Z(G)| = 4. See
+docs/V-P1-E-THEOREM1-2026-12-13.md; the bound is checked there by
+tools/defect_theorem1_check.py, which fails when the misread constant is substituted.
+
+This file still does not check the bound, on purpose: one script, one claim. Mixing an
+identity census with a bound check is how the first draft produced a false violation.
 
 What is checked, per group and per r:
   1. the group itself: closure, identity, inverses, order          (the ruler first)
