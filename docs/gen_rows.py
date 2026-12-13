@@ -49,7 +49,7 @@ PROBLEMS = [
      "complete the parameterization and machine-check it",
      "no candidate inequality has been proposed; the parameterization is the work",
      (14400, 24, 2, "python3 >=3.8")),
-    ("M08", "C:Open-Problem-1 == E:Open-Problem-2",
+    ("M08", "C:Open-Problem-1 = E:Open-Problem-2",
      "Necessary AND sufficient conditions for a rho-spectrum (or a moment sequence Dr) to come from a finite group.",
      "values lie in (0,1]; multiplicity of 1 equals |Z(G)|; every value is |C_G(g)|/|G|; Dr is completely monotone in r",
      "exhibit a family of unrealizable spectral data and prove non-realizability",
