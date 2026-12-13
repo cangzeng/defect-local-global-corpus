@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M16",
+  "proposal_id": "M16",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "The minimal-discriminant non-Galois cubic instance with #Sha(T) > 1 and the corresponding shift of tau(T).",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-02.pdf",
+    "locator": "B:Open-Problem-1"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "The minimal-discriminant non-Galois cubic instance with #Sha(T) > 1 and the corresponding shift of tau(T).",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "for quadratic K/k the norm-one torus is norm-cyclic and Sha(T) is trivial by Hasse's norm theorem",
+    "restart_condition": "complete the exact computation of the knot group over a concrete number field and substitute it into the Ono-Sansuc identity"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "B:Open-Problem-1",
+      "status": "open",
+      "missing_reason": "needs a concrete S3-closure field and exact tau; no such instance is vendored"
+    }
+  ],
+  "budget": {
+    "t": 28800,
+    "L": 48,
+    "k": 2,
+    "E": "python3 >=3.8 with exact arithmetic; number-field data must be supplied"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}
