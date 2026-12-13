@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M09",
+  "proposal_id": "M09",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "A structural formula for t, or the building-block description of the equality groups, fixing the eta-channel vector.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-05.pdf",
+    "locator": "E:Open-Problem-3"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "A structural formula for t, or the building-block description of the equality groups, fixing the eta-channel vector.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "S3, Q8, D4 attain equality (t = 2, 3, 3); the degree-weighted identity sum_{eta!=1} eta(1)c_eta = |G| - k(G)",
+    "restart_condition": "complete the building-block description of the equality groups, or establish a structural formula for t"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "E:Open-Problem-3",
+      "status": "open",
+      "missing_reason": "the degree-weighted identity is not sufficient; the structural formula is the work"
+    }
+  ],
+  "budget": {
+    "t": 14400,
+    "L": 24,
+    "k": 2,
+    "E": "python3 >=3.8; character tables for the covering families"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}

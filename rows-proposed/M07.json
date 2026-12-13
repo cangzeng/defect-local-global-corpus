@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M07",
+  "proposal_id": "M07",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "A lower-bound theorem for Dr - |Z| parameterized by the minimal centralizer index.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-03.pdf",
+    "locator": "C:Open-Problem-2"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "A lower-bound theorem for Dr - |Z| parameterized by the minimal centralizer index.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "the decay coefficient (n*cp - |Z|) is governed by the overall moments of the centralizer distribution",
+    "restart_condition": "complete the parameterization and machine-check it"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "C:Open-Problem-2",
+      "status": "open",
+      "missing_reason": "no candidate inequality has been proposed; the parameterization is the work"
+    }
+  ],
+  "budget": {
+    "t": 14400,
+    "L": 24,
+    "k": 2,
+    "E": "python3 >=3.8"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}
