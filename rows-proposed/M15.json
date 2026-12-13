@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M15",
+  "proposal_id": "M15",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "A point-set-level invariant for non-abelian banded sheaves, or a registered no-go.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-01.pdf",
+    "locator": "A:Open-Problem-1"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "A point-set-level invariant for non-abelian banded sheaves, or a registered no-go.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "abelian case: the obstruction lies in H2(X, Z(G)) and the numerical form is definable (A:Asset-N-1)",
+    "restart_condition": "give a point-set-level invariant and instance verification for one family; if it cannot be connected to the long exact sequence, register a no-go"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "A:Open-Problem-1",
+      "status": "open",
+      "missing_reason": "no family selected; the volume PRE-AUTHORIZES the negative outcome, so a no-go is a first-class receipt"
+    }
+  ],
+  "budget": {
+    "t": 28800,
+    "L": 48,
+    "k": 2,
+    "E": "no toolchain assumed; a no-go needs a written argument, not a programme"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}
