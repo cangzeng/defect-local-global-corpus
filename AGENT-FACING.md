@@ -11,7 +11,8 @@ Audience: external actors (auditors, census workers, search machines). Rules of 
    (N-C1), D ch.9 (N-D1…N-D5), E ch.7 (N-1…N-3).
 4. Every item is reproducible from a clean clone; the verifier is a command, not a person.
 
-Locator convention: volume letter is mandatory (`ANCHORING.md`).
+Locator convention: volume letter is mandatory (`ANCHORING.md`); attachments are
+`ATT-01..ATT-05.pdf` with a text track at `attachments/text/ATT-NN.md`.
 
 ================================================================
 AF-01 (TIER-1, census) Expand the small-discriminant archive — B:Open-Problem-3

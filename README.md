@@ -12,20 +12,25 @@ modes of the local–global principle — *distortion* (local objects exist, des
 are effective, the global object is distorted) and *obstruction* (a layer fails) — and
 builds a quantitative defect factor on the layers where the passage can be counted.
 
-| vol | title | layer it works on |
-|---|---|---|
-| A | Gluing Obstructions and Weighted Dictionaries in the Local–Global Passage | finite groupoid layer; defect formula, two weighting conventions |
-| B | Tamagawa Numbers, and Norm-One Tori | norm-one tori over number fields; Tamagawa number ↔ defect identity |
-| C | Fine Theory of the Defect Factor — Spectral Characterization, Central Limit, Unboundedness | finite groups; ρ-spectrum, CLT sandwidth, duality, unboundedness |
-| D | Automorphisms and Realization Defects — A Complete Archive of Three Saturated Fusion Systems | fusion systems at \|P\| ≤ 8; δ(F), σ(F), ι(F) archive |
-| E | The Spectral Gustafson Theorem and the η Channel Decomposition of the Defect Factor | finite groups; sharp constant (2r+3)\|G\|/(4·2^r), η channels |
+| vol | attachment | title | layer it works on |
+|---|---|---|---|
+| A | `ATT-01` | Gluing Obstructions and Weighted Dictionaries in the Local–Global Passage | finite groupoid layer; defect formula, two weighting conventions |
+| B | `ATT-02` | Tamagawa Numbers, and Norm-One Tori | norm-one tori over number fields; Tamagawa number ↔ defect identity |
+| C | `ATT-03` | Fine Theory of the Defect Factor — Spectral Characterization, Central Limit, Unboundedness | finite groups; ρ-spectrum, CLT sandwich, duality, unboundedness |
+| D | `ATT-04` | Automorphisms and Realization Defects — A Complete Archive of Three Saturated Fusion Systems | fusion systems at \|P\| ≤ 8; δ(F), σ(F), ι(F) archive |
+| E | `ATT-05` | The Spectral Gustafson Theorem and the η Channel Decomposition of the Defect Factor | finite groups; sharp constant (2r+3)\|G\|/(4·2^r), η channels |
+
+**Dual track**: every volume ships twice — `attachments/ATT-NN.pdf` (authoritative, hashed)
+and `attachments/text/ATT-NN.md` (verbatim extraction, localization only). A quote must
+appear in BOTH tracks or it is registered as a debt, and its anchor state is `filed`, not
+`verified`.
 
 **共同对象 / Shared object**: the defect factor `Dr(G) = ‖H¹(Fr,G)‖ / |G|^{r−1}`, the
 ratio of the number of conjugacy classes of r-tuples to `|G|^{r−1}`. A, C and E all work
 on it at different depths; B reaches it through Tamagawa numbers; D keeps it adjacent and
 explicitly declines to identify it with δ(F).
 
-**Integrity**: `MANIFEST.txt` = sha256 of the five PDF attachments. Recompute before
+**Integrity**: `MANIFEST.txt` = sha256 of all ten attachments (5 PDF + 5 text track). Recompute before
 relying on any quote; the PDF is authoritative and extracted text is localization only.
 
 **Questions**: `QUESTIONS.md` — open items lifted from each volume's OWN open-problem

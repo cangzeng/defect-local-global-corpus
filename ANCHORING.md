@@ -7,12 +7,14 @@ register (VERIFIED / FALSIFIED / SUSPENDED — specifically NOT failed).
 ## Citation shape
 
 ```text
-defect-local--global-corpus/attachments/<volume file>@<40-hex-commit-sha>:"<quote-prefix>"
+defect-local--global-corpus/attachments/ATT-NN.pdf@<40-hex-commit-sha>:"<quote-prefix>"
 ```
 
-The PDF is the authoritative source. Any extracted text is for localization only.
-`MANIFEST.txt` carries the sha256 of all five PDF attachments; recompute before relying
-on a quote.
+The PDF is the authoritative source. `attachments/text/ATT-NN.md` is a verbatim extraction
+and is for localization only. A quote must appear in BOTH tracks; one that appears only in
+the text track is registered as a debt and its anchor state is `filed`, never `verified`.
+`MANIFEST.txt` carries the sha256 of all ten attachments (5 PDF + 5 text); recompute before
+relying on a quote.
 
 ## Volume letters are mandatory, and this series proves why
 
