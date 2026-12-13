@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M13",
+  "proposal_id": "M13",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "The corollaries of the inner-product identity inner(|chi|^2,|psi|^2) = inner(chi x chi, psi x psi) for tensor multiplicities.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-03.pdf",
+    "locator": "C:Open-Problem-4"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "The corollaries of the inner-product identity inner(|chi|^2,|psi|^2) = inner(chi x chi, psi x psi) for tensor multiplicities.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "C:Theorem-7.1 gives the inner-product matrix and the identity holds",
+    "restart_condition": "not stated by the volume; the identity is registered as stated and the corollaries are undeveloped"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "C:Open-Problem-4",
+      "status": "open",
+      "missing_reason": "no corollary proposed; this is a theory debt, not a computation debt"
+    }
+  ],
+  "budget": {
+    "t": 14400,
+    "L": 24,
+    "k": 2,
+    "E": "python3 >=3.8; character tables"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}
