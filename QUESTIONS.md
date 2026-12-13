@@ -174,3 +174,21 @@ volumes' known-constraint lists differ slightly (C lists four constraints; E add
 monotonicity of Dr to the same list), but a register row may not count them as two
 independent debts. Double-counting the same open problem across volumes is the most likely
 artificial source of "demand" in this corpus, and this note exists to make it visible.
+
+---
+
+## 补齐条目（2026-12-13 补，前一版漏收）
+
+### Q16 (D:Open-Problem-3) A criterion for the loss of outer automorphisms
+- 已决: the D8 example has kernel C2 (σ(F4)=2); the V4 ladder has trivial kernel (σ≡1);
+  the C3 archive has trivial kernel (σ=1). Three carriers, two forms.
+- 未决: no criterion has been established. In the language of Alperin generating data —
+  how the Aut_F structure on essential subgroups decides whether outer automorphisms are
+  preserved — nothing has been constructed.
+- 重启条件 (volume's own): complete the archive of at least one larger p-group with more
+  than one essential subgroup and with a form of outer-automorphism loss different from D8.
+- 收据形状: one larger p-group archive + its σ, with the essential-subgroup data that
+  decides the form.
+
+**收录缺口记录**：本文件第一版（同日早间）漏收此条，而 `AGENT-FACING` 与 `TRIAGE`
+都按"四问"计过 D 卷。缺口已补，计数随之更正——见 `TRIAGE` §2.2/§3 的更正行。
