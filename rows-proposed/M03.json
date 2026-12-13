@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M03",
+  "proposal_id": "M03",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "Exact tau(T) for every quadratic field with |D| <= 100, including exact regulators in the real quadratic case.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-02.pdf",
+    "locator": "B:Open-Problem-3"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "Exact tau(T) for every quadratic field with |D| <= 100, including exact regulators in the real quadratic case.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "the identity is established at the strata B proves; the three-field archive exists",
+    "restart_condition": "produce deterministic exact-integer machine-check entries and register cross-check readings under B:Ch.6 truncation conventions"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "B:Open-Problem-3",
+      "status": "open",
+      "missing_reason": "no vendored exact-arithmetic number-field table; needs an external exact-arithmetic implementation plus a frozen data slice"
+    }
+  ],
+  "budget": {
+    "t": 7200,
+    "L": 12,
+    "k": 1,
+    "E": "python3 >=3.8, exact rational arithmetic; no floating point"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}

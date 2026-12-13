@@ -1,0 +1,58 @@
+{
+  "row_id": "ROW-2026-TBD-M01",
+  "proposal_id": "M01",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "constructed",
+    "text": "The Burnside closed form for Dr(G) equals the brute-force simultaneous-conjugacy count.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-03.pdf",
+    "locator": "C:§3.1 + E:§3.1 + C:Theorem-3.2"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "The Burnside closed form for Dr(G) equals the brute-force simultaneous-conjugacy count.",
+    "claim_ceiling": "identity only; the sharp constant (2r+3)|G|/(4*2^r) is NOT checked because its exponent is lossy in extraction",
+    "decidable_part": "closed by the receipt named below",
+    "restart_condition": "none (closed)"
+  },
+  "certificate_status": {
+    "state": "VERIFIED",
+    "certificates": [
+      {
+        "type": "U",
+        "checker": "tools/defect_spectrum.py",
+        "run_record": "data/run-proof-DLG-M01.json"
+      }
+    ],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "closed: see data/run-proof-*.json",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "C:§3.1 + E:§3.1 + C:Theorem-3.2",
+      "status": "closed",
+      "missing_reason": null
+    }
+  ],
+  "budget": {
+    "t": 0,
+    "L": 1,
+    "k": 1,
+    "E": "python3 >=3.8, stdlib only"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ],
+  "pinned_command": "python3 tools/defect_spectrum.py",
+  "expected_output": "RESULT: DEFECT IDENTITY EXACT"
+}
