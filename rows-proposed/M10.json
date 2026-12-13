@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M10",
+  "proposal_id": "M10",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "Whether the stratification along iota = Out/delta exhausts every form of delta > 1.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-04.pdf",
+    "locator": "D:Open-Problem-2"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "Whether the stratification along iota = Out/delta exhausts every form of delta > 1.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "Out(F) > 1 is necessary for delta(F) > 1; the archive contains iota = 1 (F0) and iota = 3 (F1)",
+    "restart_condition": "give a criterion in the language of essential-subgroup generating data that determines the index of Aut_F(P) in Aut(F)"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "D:Open-Problem-2",
+      "status": "open",
+      "missing_reason": "no criterion written; requires the generating-data language to be implemented"
+    }
+  ],
+  "budget": {
+    "t": 14400,
+    "L": 24,
+    "k": 2,
+    "E": "python3 >=3.8"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}

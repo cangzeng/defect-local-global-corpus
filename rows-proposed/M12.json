@@ -1,0 +1,50 @@
+{
+  "row_id": "ROW-2026-TBD-M12",
+  "proposal_id": "M12",
+  "ledger": "agent-math-ledger",
+  "note": "PROPOSAL ONLY. The registrar's counter allocates the final row id; this file must not be merged with an invented id.",
+  "object_registration": {
+    "status": "registered",
+    "text": "For fixed k(G) and r > 1: the extremal values of Dr, and the classification of attaining groups.",
+    "source_anchor_zh": "defect-local--global-corpus/attachments/ATT-01.pdf",
+    "locator": "A:Open-Problem-2"
+  },
+  "proposition_registration": {
+    "status": "author_claimed",
+    "text": "For fixed k(G) and r > 1: the extremal values of Dr, and the classification of attaining groups.",
+    "claim_ceiling": "open problem as stated by the volume; see QUESTIONS.md",
+    "decidable_part": "endpoints are k(G) and |Z(G)|; nonabelian groups decrease strictly; equality characterization is closed",
+    "restart_condition": "not stated as one sentence by the volume; the two constraint regimes (fixed k(G), fixed |G|) are its stated boundary"
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "certificates": [],
+    "alignment": {
+      "L0": "located: ATT-NN at pinned commit + sha256 in MANIFEST",
+      "L1": "mapped: locator -> volume section",
+      "L2": "open: independent recomputation absent",
+      "L3": "advisory: none"
+    }
+  },
+  "protocol_slots": [
+    {
+      "id": "A:Open-Problem-2",
+      "status": "open",
+      "missing_reason": "needs a group census; and the register must carry both constraint regimes separately or the row is ill-posed"
+    }
+  ],
+  "budget": {
+    "t": 28800,
+    "L": 48,
+    "k": 2,
+    "E": "python3 >=3.8 plus a group census"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-13T10:20:00Z",
+      "event": "proposal_filed",
+      "actor": "registrar-desk",
+      "note": "filed from docs/TRIAGE-2026-12-13.md; not yet registered"
+    }
+  ]
+}
