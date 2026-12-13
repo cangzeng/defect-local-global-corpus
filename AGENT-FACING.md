@@ -183,3 +183,28 @@ VERIFIER: any reader can check a quoted locator against the pinned PDF in one st
 FAILURE BRANCH PAYS: a hit is a finding with zero computational cost. A false hit is
 equally cheap to refute, which is why this is the correct entry point for a new actor.
 ETA: minutes. WEIGHT: Sigma (1).
+
+================================================================
+AF-11 (TIER-2, criterion) When outer automorphisms survive the fusion system — D:Open-Problem-3
+================================================================
+CLAIM: sigma(F) = [Aut(P) : Aut(F)] has been read on three carriers and takes two forms.
+D8 gives sigma(F4) = 2 — kernel C2, the essential subgroup unique and normal (V4), Aut_F(V4)
+~= S3 — while the V4 ladder and the C3 archive give sigma = 1. No criterion in Alperin
+generating data decides which form a given saturated system gets: the volume archives the
+three carriers and stops.
+INPUT: D ch.3-4 ((sigma, delta, iota) table, MC-D5 data), ATT-04.pdf; D:Open-Problem-3;
+QUESTIONS.md Q16.
+OPERATION: (i) restate sigma at the level of maps — when Out(P) -> Out(F) is injective on the
+essential-subgroup restriction; (ii) test every archived carrier against the proposed
+criterion, including the negative case that the unique essential subgroup is normal and the
+positive case of the trivial kernel; (iii) extend the archive by one larger p-group with at
+least two essential subgroups and a loss form different from D8's.
+OUTPUT: a criterion + a carrier table + one new machine-checked archive entry.
+VERIFIER: a script rebuilding sigma from the essential-subgroup data alone — no appeal to
+the paper's table — run on the three archived carriers and on the new one.
+FAILURE BRANCH PAYS: D ch.9 N-D3 (coverage is |P| <= 8; preservation tests over larger
+p-groups are not carried out) and N-D4 (exotic systems: delta behaviour declared open) are
+the pre-written kill-shapes. A proposed criterion that mis-decides D8 or the V4 ladder dies
+on published data at zero cost; a carrier where criterion and machine check disagree is a
+defect in one of the two, weight equal to a construction.
+ETA: days for criterion + carrier table; weeks for one new p-group archive. WEIGHT: Sigma (3).
