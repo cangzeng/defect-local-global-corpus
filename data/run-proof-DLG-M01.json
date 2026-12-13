@@ -1,0 +1,28 @@
+{
+  "schema": "run-proof/v1",
+  "id": "DLG-M01",
+  "claim": "the Burnside closed form for Dr(G) equals the brute-force simultaneous-conjugacy count on six small groups for r=1,2,3",
+  "source_anchor": [
+    "C:§3.1",
+    "E:§3.1",
+    "C:Theorem-3.2"
+  ],
+  "command_as_run": "python3 tools/defect_spectrum.py",
+  "pinned_command": "python3 tools/defect_spectrum.py",
+  "environment": "python3 3.13.14, stdlib only (itertools, fractions, sys); no network, no vendored data, no RNG",
+  "clean_tree": "copy of this repository without .git; attachments present but unread by the checker",
+  "runs": 2,
+  "exit_codes": [
+    0,
+    0
+  ],
+  "stdout_bytes": 1259,
+  "stdout_sha256": "50d70ec3d301384f1485d368a4d985ed724d75b66fc697c8bf82ab621afa0ea1",
+  "stdout_identical_across_runs": true,
+  "script": "tools/defect_spectrum.py",
+  "script_sha256": "56fbaa153e7a629de7e59610aad2bf6be7d2f85dac1ae295854340bb43e49275",
+  "expected_output_line": "RESULT: DEFECT IDENTITY EXACT",
+  "ran_at_utc": "2026-12-13T09:42:17Z",
+  "scope": "identity only. The sharp constant (2r+3)|G|/(4*2^r) and its equality case are NOT checked: E:Theorem-1's exponent is lossy in the extracted text, and a checker built on a guessed exponent manufactures violations.",
+  "note": "A4 was mis-generated in the first draft of this script (a 4-cycle slipped in where a 3-cycle belonged, giving order 24). The ruler caught it before any result was reported."
+}
