@@ -1,0 +1,5 @@
+d9a6bb42514133c15e9d2e5ef1f6a243fb70976f778c089001709df482b5a4ec  attachments/Defect Local--Global A; Gluing Obstructions and Weighted Dictionaries in the Local--Global Passage.pdf
+857ac93456024db9af4f61e6384d6d80ddfa04b6bf99dac8213fd196f2e1edb6  attachments/Local--Global Defects B; Tamagawa Numbers, and Norm-One Tori Local--Global Identities for Norm-One Tori of Rank One.pdf
+a8e5d8af265f0e38a8fe376302d0a79f6db4b0d20c3417c3aef7bc473b8ce5bd  attachments/Local--Global Defects C; Fine Theory of the Defect Factor------Spectral Characterization, Central Limit, and Unboundedness.pdf
+36f7fba094dc96e89d23947aaccdbf759d7c8111efdbf8bb040e6d750a8163ee  attachments/Local--Global Defects D; Automorphisms and Realization Defects---A Complete Archive of Three Saturated Fusion Systems.pdf
+3246eced37aff6e019342eaf452f9443e5473b7e575393e6ce1ed5bc59be0113  attachments/Local–Global Defect E; The Spectral Gustafson Theorem and the η Channel Decomposition of the Defect Factor.pdf
